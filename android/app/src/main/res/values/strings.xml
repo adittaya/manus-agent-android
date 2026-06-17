@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Manus Agent</string>
+    <string name="config_title">Configure Manus Agent</string>
+    <string name="api_key_label">NVIDIA API Key</string>
+    <string name="api_key_hint">nvapi-...</string>
+    <string name="scan_qr">Scan QR Code</string>
+    <string name="start_btn">Start Agent</string>
+    <string name="sandbox_running">Sandbox running</string>
+    <string name="sandbox_stopped">Sandbox stopped</string>
+    <string name="chat_hint">Message the agent…</string>
+    <string name="send_btn">Send</string>
+    <string name="vnc_fullscreen">Fullscreen</string>
+    <string name="stop_btn">Stop</string>
+    <string name="channel_sandbox">Sandbox Service</string>
+</resources>

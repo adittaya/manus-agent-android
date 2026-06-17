@@ -1,0 +1,11 @@
+node_modules/
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.DS_Store
+sandbox-builder/rootfs/
+
+# 156MB built artifact - must build locally
+android/app/src/main/assets/sandbox.tar.gz

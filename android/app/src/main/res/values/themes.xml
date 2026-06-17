@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ManusAgent" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#0A84FF</item>
+        <item name="colorPrimaryVariant">#0060CC</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#30D158</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="colorTertiary">#FF9F0A</item>
+        <item name="colorError">#FF453A</item>
+        <item name="android:colorBackground">#0F0F0F</item>
+        <item name="colorSurface">#1C1C1E</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="colorOnSurfaceVariant">#8E8E93</item>
+        <item name="colorOutline">#3A3A3C</item>
+        <item name="android:statusBarColor">#0F0F0F</item>
+        <item name="android:navigationBarColor">#0F0F0F</item>
+        <item name="elevationOverlayEnabled">true</item>
+        <item name="elevationOverlayColor">#1C1C1E</item>
+    </style>
+</resources>
